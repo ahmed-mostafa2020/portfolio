@@ -10,9 +10,16 @@
   "hero": {
     "greeting": "Hello, I'm",
     "name": "Ahmed Mostafa",
-    "roles": ["Senior Frontend Developer", "React.js / Next.js Specialist", "UI/UX Enthusiast", "AI Integration Engineer", "Web Performance Expert", "Firebase & Google Services Specialist"],
+    "roles": [
+      "Mid-Senior Frontend Developer",
+      "React.js / Next.js Specialist",
+      "UI/UX Enthusiast",
+      "AI Integration Engineer",
+      "Web Performance Expert",
+      "Firebase & Google Services Specialist"
+    ],
     "location": "Cairo, Egypt",
-    "summary": "Impact-driven Senior Frontend Developer specializing in the React.js and Next.js ecosystem. Proven track record of architecting scalable enterprise applications, optimizing web performance, and mentoring engineering teams.",
+    "summary": "Mid-Senior Frontend Developer with 3+ years of experience building production React.js and Next.js applications for KSA-based companies, including two platforms built single-handedly from scratch and a government platform for the Ministry of Endowments. Focused on web performance, multilingual RTL/LTR interfaces, and scalable data layers.",
     "cta": "View My Work",
     "downloadCv": "Download CV",
     "chatOnWhatsapp": "Chat on WhatsApp"
@@ -36,19 +43,23 @@
     "present": "Present",
     "roles": {
       "guestna": {
-        "title": "Senior Frontend Developer",
+        "title": "Mid-Senior Frontend Developer",
         "company": "GuestNa",
         "period": "Aug 2024 – Present",
         "location": "KSA (Remote)",
         "bullets": [
-          "Architected an enterprise-grade migration to Next.js 14 (App Router) with PWA support, achieving a 35% improvement in Lighthouse performance scores and full offline usability.",
+          "Sole frontend developer: built both the B2B portal and the B2C platform from scratch, owning the full frontend from architecture to production alongside the backend and QA engineers.",
+          "Led the migration to Next.js 14 (App Router) with PWA support, achieving a 35% improvement in Lighthouse performance scores and full offline usability.",
           "Engineered an efficient data synchronization and caching layer for B2B and B2C portals, reducing redundant API queries by 40% through TanStack Query alongside Redux Persist.",
           "Spearheaded a fully localized, multilingual platform (EN/AR) with comprehensive RTL support, increasing user acquisition in regional GCC markets by 25%.",
           "Optimized marketing tracking and SEO by integrating GA4, GTM, and Geolocation-based routing, boosting organic traffic by 30%.",
-          "Secured application boundaries against XSS attacks, achieving strict PCI compliance via Next.js proxy route handlers and CSP middleware for Apple Pay integrations.",
+          "Hardened the Apple Pay checkout flow with Content-Security-Policy middleware and server-side Next.js proxy route handlers, keeping payment credentials off the client.",
           "Enhanced production observability, decreasing MTTR of critical UI anomalies by 45% through end-to-end Sentry tracing and automated sourcemap uploads."
         ],
-        "links": ["guestna-edu.com", "guestna.app"]
+        "links": [
+          "guestna-edu.com",
+          "guestna.app"
+        ]
       },
       "arabiaIt": {
         "title": "Frontend Developer",
@@ -60,47 +71,82 @@
           "Streamlined governmental data collection, reducing user input errors by 25% through a reusable UI component library with robust validation using Formik and Yup.",
           "Improved cross-device usability and layout stability, decreasing UI-related bug reports by 40% through rigorous debugging and fluid responsive design."
         ],
-        "links": ["saee.org.sa"]
+        "links": [
+          "saee.org.sa"
+        ]
       }
     }
   },
   "projects": {
-    "title": "Featured Projects",
+    "title": "Freelance Projects",
     "subtitle": "A selection of recent work I'm proud of",
     "viewProject": "View Project",
     "items": {
       "waratel": {
-        "title": "Waratel LMS",
+        "title": "Wartel LMS",
         "description": "A comprehensive Learning Management System with multi-role architecture for Students, Teachers, and Parents. Premium glassmorphic UI with dark mode, automated Arabic/English switching, GA4 analytics, and real-time push notifications via Firebase Cloud Messaging.",
-        "tech": ["Next.js", "TypeScript", "Redux Toolkit", "TanStack Query", "Tailwind CSS", "Firebase", "PWA", "Sentry"],
+        "tech": [
+          "Next.js",
+          "TypeScript",
+          "Redux Toolkit",
+          "TanStack Query",
+          "Tailwind CSS",
+          "Firebase",
+          "PWA",
+          "Sentry"
+        ],
         "url": "https://wartel-academy.com/ar",
         "featured": true
       },
       "quran": {
         "title": "Daily Quran Examination",
         "description": "A Progressive Web App for daily Quran examinations with custom state hooks, secure authentication flows, decoupled theme resolvers to eliminate UI flickering, and advanced LTR/RTL support.",
-        "tech": ["Next.js", "Tailwind CSS", "Firebase", "TypeScript", "Framer Motion", "PWA"],
+        "tech": [
+          "Next.js",
+          "Tailwind CSS",
+          "Firebase",
+          "TypeScript",
+          "Framer Motion",
+          "PWA"
+        ],
         "url": "http://quran.watawanu.com",
         "featured": true
       },
       "tastyFood": {
         "title": "Tasty Food",
         "description": "A comprehensive multi-page application with dynamic English/Arabic language toggling, system-wide dark mode, advanced product filtering, and a reusable component architecture.",
-        "tech": ["Next.js", "REST API", "Formik", "Yup", "Material UI", "SASS"],
+        "tech": [
+          "Next.js",
+          "REST API",
+          "Formik",
+          "Yup",
+          "Material UI",
+          "SASS"
+        ],
         "url": "https://tasty-food-eta.vercel.app/",
         "featured": true
       },
       "atomica": {
         "title": "Atomica (Figma Plugin)",
         "description": "Custom color system generator with AI-driven palette generation, custom-named color collections, and seamless one-click export of styles, variables, and JSON files for developer handoff.",
-        "tech": ["HTML", "CSS", "JavaScript", "Figma API"],
+        "tech": [
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "Figma API"
+        ],
         "url": "https://www.atomica.design/",
         "featured": false
       },
       "foodly": {
         "title": "Foodly (E-Commerce)",
         "description": "Extensive 14-page custom web application built from scratch with Landing, About, Cart, Checkout, Shop, Menu, Testimonials, Contact, and FAQ pages with responsive layouts.",
-        "tech": ["jQuery", "JavaScript", "CSS3", "HTML5"],
+        "tech": [
+          "jQuery",
+          "JavaScript",
+          "CSS3",
+          "HTML5"
+        ],
         "url": "https://foodly.amrbdr.com/",
         "featured": false
       }

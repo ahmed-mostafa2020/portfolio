@@ -10,9 +10,16 @@
   "hero": {
     "greeting": "مرحباً، أنا",
     "name": "أحمد مصطفى",
-    "roles": ["مطور واجهات أمامية أول", "متخصص React.js / Next.js", "مهتم بتجربة المستخدم", "مهندس دمج الذكاء الاصطناعي", "خبير تحسين أداء الويب", "متخصص Firebase وخدمات Google"],
+    "roles": [
+      "مطور واجهات أمامية (Mid-Senior)",
+      "متخصص React.js / Next.js",
+      "مهتم بتجربة المستخدم",
+      "مهندس دمج الذكاء الاصطناعي",
+      "خبير تحسين أداء الويب",
+      "متخصص Firebase وخدمات Google"
+    ],
     "location": "القاهرة، مصر",
-    "summary": "مطور واجهات أمامية أول مدفوع بالتأثير، متخصص في بيئة React.js و Next.js. سجل حافل في تصميم تطبيقات مؤسسية قابلة للتوسع، وتحسين أداء الويب، وتوجيه فرق الهندسة.",
+    "summary": "مطور واجهات أمامية (Mid-Senior) بخبرة +3 سنوات في بناء تطبيقات React.js و Next.js لشركات سعودية، منها منصتان بنيتهما بمفردي من الصفر، ومنصة حكومية لوزارة الأوقاف. أركز على أداء الويب، والواجهات متعددة اللغات بدعم RTL/LTR، وطبقات بيانات قابلة للتوسع.",
     "cta": "شاهد أعمالي",
     "downloadCv": "تحميل السيرة الذاتية",
     "chatOnWhatsapp": "تواصل عبر واتساب"
@@ -36,19 +43,23 @@
     "present": "الحالي",
     "roles": {
       "guestna": {
-        "title": "مطور واجهات أمامية أول",
+        "title": "مطور واجهات أمامية (Mid-Senior)",
         "company": "GuestNa",
         "period": "أغسطس 2024 – الحالي",
         "location": "السعودية (عن بعد)",
         "bullets": [
-          "صممت هجرة مؤسسية إلى Next.js 14 (App Router) مع دعم PWA، محققاً تحسن بنسبة 35% في أداء Lighthouse وسهولة الاستخدام دون اتصال.",
+          "المطور الوحيد للواجهات الأمامية: بنيت بوابة B2B ومنصة B2C من الصفر، ومسؤول عن الواجهة الأمامية كاملة من التصميم المعماري حتى الإنتاج بالتعاون مع فريقي الباك إند والـ QA.",
+          "قدت الهجرة إلى Next.js 14 (App Router) مع دعم PWA، محققاً تحسن بنسبة 35% في أداء Lighthouse وسهولة الاستخدام دون اتصال.",
           "هندست طبقة لمزامنة البيانات والتخزين المؤقت لبوابات B2B و B2C، مما قلل الاستعلامات المكررة بنسبة 40% باستخدام TanStack Query و Redux Persist.",
           "قدت تطوير منصة متعددة اللغات (EN/AR) مع دعم شامل لـ RTL، مما زاد من اكتساب المستخدمين في أسواق الخليج بنسبة 25%.",
           "حسنت تتبع التسويق وتحسين محركات البحث عبر دمج GA4 و GTM والتوجيه الجغرافي، مما زاد الزيارات العضوية بنسبة 30%.",
-          "أمنت حدود التطبيق ضد هجمات XSS، مع تحقيق الامتثال الصارم لـ PCI عبر Next.js proxy و CSP middleware لتكامل Apple Pay.",
+          "أمّنت مسار الدفع عبر Apple Pay باستخدام CSP middleware و Next.js proxy route handlers من جهة الخادم، لإبقاء بيانات الدفع بعيداً عن المتصفح.",
           "عززت المراقبة الإنتاجية، مما قلل MTTR للأخطاء الحرجة بنسبة 45% عبر Sentry tracing ورفع sourcemaps التلقائي."
         ],
-        "links": ["guestna-edu.com", "guestna.app"]
+        "links": [
+          "guestna-edu.com",
+          "guestna.app"
+        ]
       },
       "arabiaIt": {
         "title": "مطور واجهات أمامية",
@@ -60,47 +71,82 @@
           "بسطت جمع البيانات الحكومية، مما قلل أخطاء الإدخال بنسبة 25% عبر مكتبة مكونات UI قابلة لإعادة الاستخدام مع تحقق Formik و Yup.",
           "حسنت قابلية الاستخدام عبر الأجهزة، مما قلل تقارير أخطاء الواجهة بنسبة 40% عبر التصحيح الدقيق والتصميم المتجاوب."
         ],
-        "links": ["saee.org.sa"]
+        "links": [
+          "saee.org.sa"
+        ]
       }
     }
   },
   "projects": {
-    "title": "المشاريع المميزة",
+    "title": "مشاريع فريلانس",
     "subtitle": "مجموعة من الأعمال الحديثة التي أفتخر بها",
     "viewProject": "عرض المشروع",
     "items": {
       "waratel": {
         "title": "أكاديمية ورتل",
         "description": "نظام إدارة تعلم شامل مع هندسة متعددة الأدوار للطلاب والمعلمين وأولياء الأمور. واجهة زجاجية متميزة مع وضع داكن، تبديل تلقائي بين العربية والإنجليزية، تحليلات GA4، وإشعارات فورية عبر Firebase Cloud Messaging.",
-        "tech": ["Next.js", "TypeScript", "Redux Toolkit", "TanStack Query", "Tailwind CSS", "Firebase", "PWA", "Sentry"],
+        "tech": [
+          "Next.js",
+          "TypeScript",
+          "Redux Toolkit",
+          "TanStack Query",
+          "Tailwind CSS",
+          "Firebase",
+          "PWA",
+          "Sentry"
+        ],
         "url": "https://wartel-academy.com/ar",
         "featured": true
       },
       "quran": {
         "title": "اختبار القرآن اليومي",
         "description": "تطبيق ويب تقدمي للاختبارات القرآنية مع hooks مخصصة، تدفقات مصادقة آمنة، محللات سمات منفصلة لمنع وميض الواجهة، ودعم متقدم لـ LTR/RTL.",
-        "tech": ["Next.js", "Tailwind CSS", "Firebase", "TypeScript", "Framer Motion", "PWA"],
+        "tech": [
+          "Next.js",
+          "Tailwind CSS",
+          "Firebase",
+          "TypeScript",
+          "Framer Motion",
+          "PWA"
+        ],
         "url": "http://quran.watawanu.com",
         "featured": true
       },
       "tastyFood": {
         "title": "Tasty Food",
         "description": "تطبيق شامل متعدد الصفحات مع تبديل ديناميكي بين الإنجليزية والعربية، وضع داكن، تصفية متقدمة للمنتجات، وبنية مكونات قابلة لإعادة الاستخدام.",
-        "tech": ["Next.js", "REST API", "Formik", "Yup", "Material UI", "SASS"],
+        "tech": [
+          "Next.js",
+          "REST API",
+          "Formik",
+          "Yup",
+          "Material UI",
+          "SASS"
+        ],
         "url": "https://tasty-food-eta.vercel.app/",
         "featured": true
       },
       "atomica": {
         "title": "Atomica (إضافة Figma)",
         "description": "مولد أنظمة ألوان مخصصة مع توليد لوحات ألوان بالذكاء الاصطناعي، مجموعات ألوان مسماة، وتصدير بنقرة واحدة للأنماط والمتغيرات وملفات JSON لتسليم المطورين.",
-        "tech": ["HTML", "CSS", "JavaScript", "Figma API"],
+        "tech": [
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "Figma API"
+        ],
         "url": "https://www.atomica.design/",
         "featured": false
       },
       "foodly": {
         "title": "Foodly (تجارة إلكترونية)",
         "description": "تطبيق ويب مخصص من 14 صفحة يشمل صفحات الهبوط، حول، السلة، الدفع، المتجر، القائمة، الشهادات، التواصل، والأسئلة الشائعة مع تخطيطات متجاوبة.",
-        "tech": ["jQuery", "JavaScript", "CSS3", "HTML5"],
+        "tech": [
+          "jQuery",
+          "JavaScript",
+          "CSS3",
+          "HTML5"
+        ],
         "url": "https://foodly.amrbdr.com/",
         "featured": false
       }
