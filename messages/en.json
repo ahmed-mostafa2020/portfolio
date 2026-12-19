@@ -19,7 +19,7 @@
       "Firebase & Google Services Specialist"
     ],
     "location": "Cairo, Egypt",
-    "summary": "Mid-Senior Frontend Developer with 3+ years of experience building production React.js and Next.js applications for KSA-based companies, including two platforms whose frontends I built single-handedly from scratch, and a government platform for the Ministry of Endowments. Currently leading frontend work, mentoring and code-reviewing a fellow developer. Focused on web performance, multilingual RTL/LTR interfaces, and scalable data layers.",
+    "summary": "Mid-Senior Frontend Developer with 3+ years of experience building production React.js and Next.js applications for KSA-based companies, including two platforms whose frontends I built single-handedly from scratch, and a government platform for the Ministry of Endowments. Now also mentoring and code-reviewing a newly joined developer. Focused on web performance, multilingual RTL/LTR interfaces, and scalable data layers.",
     "cta": "View My Work",
     "downloadCv": "Download CV",
     "chatOnWhatsapp": "Chat on WhatsApp"
@@ -49,7 +49,7 @@
         "location": "KSA (Remote)",
         "bullets": [
           "Single-handedly built the frontend of both the B2B portal and the B2C platform from scratch, owning it from architecture to production alongside the backend and QA engineers.",
-          "Lead frontend development: mentor a frontend developer, review their code and set the team’s frontend standards.",
+          "Onboard and mentor a newly joined frontend developer, reviewing their code against the project’s conventions.",
           "Led the migration to Next.js 14 (App Router) with PWA support, achieving a 35% improvement in Lighthouse performance scores and full offline usability.",
           "Engineered an efficient data synchronization and caching layer for B2B and B2C portals, reducing redundant API queries by 40% through TanStack Query alongside Redux Persist.",
           "Spearheaded a fully localized, multilingual platform (EN/AR) with comprehensive RTL support, increasing user acquisition in regional GCC markets by 25%.",
